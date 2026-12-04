@@ -122,3 +122,17 @@ body.term-global-care .lt3-pill-global-care .elementor-button {
 .lt3-svc .elementor-counter, .lt3-svc-dark .elementor-counter, #sec-metodo .elementor-counter { align-items: flex-start !important; text-align: left !important; }
 .lt3-svc .elementor-counter-number-wrapper, .lt3-svc-dark .elementor-counter-number-wrapper, #sec-metodo .elementor-counter-number-wrapper, .lt3-svc .elementor-counter-title, .lt3-svc-dark .elementor-counter-title, #sec-metodo .elementor-counter-title { justify-content: flex-start !important; text-align: left !important; width: 100%; }
 .lt3-svc .elementor-counter-number, .lt3-svc-dark .elementor-counter-number, #sec-metodo .elementor-counter-number { text-align: left !important; }
+.lt3-svc .elementor-counter-number-prefix, .lt3-svc .elementor-counter-number-suffix, .lt3-svc-dark .elementor-counter-number-prefix, .lt3-svc-dark .elementor-counter-number-suffix, #sec-metodo .elementor-counter-number-prefix, #sec-metodo .elementor-counter-number-suffix { flex-grow: 0 !important; flex-basis: auto !important; }
+
+/* Modulo contatti (Elementor Pro Form) */
+.lt3-form .elementor-field-group { margin-bottom: 4px; }
+.lt3-form .elementor-field-label { font: 600 13px/1.3 Outfit, sans-serif; letter-spacing: .04em; color: #0D2B19 !important; margin-bottom: 8px; }
+.lt3-form .elementor-field-textual, .lt3-form select { background: #FFFFFF; border: 1px solid rgba(23, 86, 50, .32); border-radius: 6px; color: #0D2B19; font: 400 16px/1.4 Outfit, sans-serif; padding: 14px 16px; }
+.lt3-form .elementor-field-textual:focus, .lt3-form select:focus { border-color: #175632; outline: 2px solid rgba(23, 86, 50, .25); outline-offset: 1px; }
+.lt3-form .elementor-field-type-acceptance label, .lt3-form .elementor-field-type-acceptance label a { font: 400 15px/1.5 Outfit, sans-serif; color: #3E5A4A; }
+.lt3-form .elementor-field-type-acceptance label a { color: #175632; text-decoration: underline; }
+.lt3-form .elementor-field-type-acceptance .elementor-field-subgroup { align-items: flex-start; }
+.lt3-form .elementor-button { background-color: #175632 !important; color: #FFFFFF !important; border-radius: 999px; padding: 16px 32px; font-weight: 600; }
+.lt3-form .elementor-button:hover { background-color: #A9C7B0 !important; color: #0D2B19 !important; }
+.lt3-form .elementor-message-success { color: #175632; font-size: 16px; }
+.lt3-form .elementor-message-danger { color: #8B1A1A; font-size: 16px; }
