@@ -1,0 +1,11 @@
+vecchio_url,nuovo_url,stato
+# DA COMPLETARE: la mappa dei vecchi URL di lt3.it non è stata acquisita (il vecchio sito non è raggiungibile dalla sessione di lavoro).
+# Proposta di corrispondenza, da verificare con la sitemap del sito attuale:
+/ (home),/,nessun redirect
+/chi-siamo*,/chi-siamo/,da verificare
+/contatti*,/contatti/,da verificare
+/eventi* o /events*,/events/,da verificare
+/comunicazione* o /communication*,/communication/,da verificare
+/formazione-ecm* o /scientific*,/scientific/,da verificare
+/privacy*,/privacy-policy/,da verificare
+/cookie*,/cookie-policy/,da verificare
