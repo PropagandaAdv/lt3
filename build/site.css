@@ -1,0 +1,109 @@
+/* LT3 – CSS di sito (generato da build/). Le regole per i template stanno qui perché Elementor genera CSS con specificità alta. */
+body.post-type-archive-case_history:not(.tax-area) .lt3-pill-all .elementor-button,
+body.term-events .lt3-pill-events .elementor-button,
+body.term-communication .lt3-pill-communication .elementor-button,
+body.term-scientific .lt3-pill-scientific .elementor-button,
+body.term-global-care .lt3-pill-global-care .elementor-button {
+  background-color: #175632 !important;
+  color: #FFFFFF !important;
+  border-color: #175632 !important;
+}
+
+/* Quadratini decorativi (contenitori vuoti da 10px): sotto i 768px Elementor porta i contenitori figli al 100%, qui no */
+.e-con.e-con-full.e-child:not(:has(*)) {
+  flex: 0 0 10px;
+  width: 10px !important;
+  min-width: 10px;
+  max-width: 10px;
+  min-height: 10px;
+  align-self: center;
+}
+
+/* Home – hero: sfumatura sopra l'header (leggibilità del menu su immagini chiare), solo con l'effetto di scroll attivo */
+@media (min-width: 1025px) and (prefers-reduced-motion: no-preference) {
+  #sec-hero .lt3-stage::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; top: 0;
+    height: 170px;
+    background: linear-gradient(180deg, rgba(13, 43, 25, .55), rgba(13, 43, 25, 0));
+    z-index: 1;
+    pointer-events: none;
+  }
+}
+/* Home – hero: overlay più deciso solo quando l'immagine è l'ospedale soleggiato (slide 03 e payoff) */
+#sec-hero:has(.lt3-cap-3.on) .lt3-scrim,
+#sec-hero:has(.lt3-payoff.on) .lt3-scrim {
+  background:
+    linear-gradient(90deg, rgba(13, 43, 25, .80) 0%, rgba(13, 43, 25, .56) 42%, rgba(13, 43, 25, .06) 74%),
+    linear-gradient(0deg, rgba(13, 43, 25, .58) 0%, rgba(13, 43, 25, 0) 50%);
+}
+
+/* Home – le etichette (div) non vanno a capo */
+#sec-anime div.elementor-heading-title,
+#sec-metodo div.elementor-heading-title {
+  white-space: nowrap;
+}
+
+/* Home – metodo: contatori e passi su quattro colonne affiancate (come nel prototipo) e numeri allineati a sinistra */
+@media (min-width: 1025px) {
+  #sec-metodo .e-con-inner > .e-con:last-child > .e-con,
+  #sec-metodo .e-con-inner > .e-con:nth-last-child(2) > .e-con {
+    width: calc(25% - 24px) !important;
+  }
+}
+#sec-metodo .elementor-counter,
+#sec-metodo .elementor-counter-number-wrapper,
+#sec-metodo .elementor-counter-title {
+  text-align: left;
+}
+
+/* ===== Componenti delle pagine interne (si richiamano con la classe CSS del widget o del contenitore) ===== */
+.lt3-label .elementor-heading-title { font: 600 12px/1.3 Outfit, sans-serif; letter-spacing: .2em; text-transform: uppercase; white-space: nowrap; }
+.lt3-h3s .elementor-heading-title { font-size: 26px; letter-spacing: -.4px; line-height: 1.15; }
+.lt3-lead, .lt3-lead p { font-size: 20px; line-height: 1.55; }
+.lt3-lead { max-width: 680px; }
+.lt3-lead p, .lt3-copy p { margin: 0 0 1em; }
+.lt3-copy, .lt3-copy p { font-size: 18px; line-height: 1.65; }
+
+/* Pulsanti: base verde pieno (il Kit applica un fondo salvia), poi le varianti */
+.elementor-widget-button .elementor-button { background-color: #175632; color: #FFFFFF; }
+.elementor-widget-button .elementor-button:hover { background-color: #A9C7B0; color: #0D2B19; }
+.lt3-btn-white .elementor-button { background-color: #FFFFFF !important; color: #0D2B19 !important; border: 1px solid #FFFFFF !important; }
+.lt3-btn-white .elementor-button:hover { background-color: #A9C7B0 !important; border-color: #A9C7B0 !important; }
+.lt3-btn-line .elementor-button { background-color: transparent !important; color: #FFFFFF !important; border: 1px solid #A9C7B0 !important; }
+.lt3-btn-line .elementor-button:hover { background-color: #A9C7B0 !important; color: #0D2B19 !important; }
+.lt3-btn-green .elementor-button { border: 1px solid #A9C7B0; }
+.lt3-link .elementor-button { background-color: transparent !important; padding: 0 !important; border-radius: 0; border-bottom: 1px solid currentColor; color: #175632 !important; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; }
+.lt3-link .elementor-button:hover { color: #8FB39A !important; }
+
+/* Griglie e voci di servizio */
+.e-con.lt3-grid2 { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px 40px; }
+.e-con.lt3-grid3 { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 56px 40px; }
+@media (max-width: 1024px) { .e-con.lt3-grid3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 767px) { .e-con.lt3-grid2, .e-con.lt3-grid3 { grid-template-columns: 1fr; gap: 40px; } }
+.e-con.lt3-svc { border-top: 1px solid rgba(23, 86, 50, .22); padding-top: 24px; }
+.e-con.lt3-svc-dark { border-top: 1px solid rgba(169, 199, 176, .3); padding-top: 24px; }
+
+/* Testata delle pagine interne: immagine dal contenitore, overlay definito qui (decisione 2: più luce, stessa linea cromatica) */
+.e-con.lt3-pagehero { background-color: #0D2B19; background-size: cover; background-position: center; }
+.e-con.lt3-pagehero::before {
+  opacity: 1 !important;
+  background: linear-gradient(90deg, rgba(13, 43, 25, .80) 0%, rgba(13, 43, 25, .56) 46%, rgba(13, 43, 25, .10) 86%),
+              linear-gradient(0deg, rgba(13, 43, 25, .40) 0%, rgba(13, 43, 25, 0) 46%) !important;
+}
+
+/* Testata: testo introduttivo più chiaro (contrasto sopra l'immagine); su mobile overlay verticale più deciso */
+.lt3-pagehero .lt3-lead, .lt3-pagehero .lt3-lead p { color: #EAF2EC !important; }
+@media (max-width: 767px) {
+  .e-con.lt3-pagehero::before { background: linear-gradient(180deg, rgba(13, 43, 25, .6) 0%, rgba(13, 43, 25, .84) 100%) !important; }
+}
+
+/* FAQ (widget Accordion) */
+.lt3-faq .elementor-accordion-item { border: 0; border-bottom: 1px solid rgba(23, 86, 50, .22); }
+.lt3-faq .elementor-accordion-item:first-child { border-top: 1px solid rgba(23, 86, 50, .22); }
+.lt3-faq .elementor-tab-title { padding: 26px 0; }
+.lt3-faq .elementor-tab-title, .lt3-faq .elementor-tab-title a { font: 300 24px/1.25 Outfit, sans-serif; letter-spacing: -.01em; color: #0D2B19 !important; }
+.lt3-faq .elementor-tab-title.elementor-active, .lt3-faq .elementor-tab-title.elementor-active a { color: #175632 !important; }
+.lt3-faq .elementor-tab-content { padding: 0 0 28px; border: 0; font-size: 18px; line-height: 1.65; color: #3E5A4A; max-width: 820px; }
+.lt3-faq .elementor-accordion-icon, .lt3-faq .elementor-accordion-icon i, .lt3-faq .elementor-accordion-icon svg { color: #175632; fill: #175632; }
