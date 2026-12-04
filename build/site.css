@@ -107,3 +107,18 @@ body.term-global-care .lt3-pill-global-care .elementor-button {
 .lt3-faq .elementor-tab-title.elementor-active, .lt3-faq .elementor-tab-title.elementor-active a { color: #175632 !important; }
 .lt3-faq .elementor-tab-content { padding: 0 0 28px; border: 0; font-size: 18px; line-height: 1.65; color: #3E5A4A; max-width: 820px; }
 .lt3-faq .elementor-accordion-icon, .lt3-faq .elementor-accordion-icon i, .lt3-faq .elementor-accordion-icon svg { color: #175632; fill: #175632; }
+
+/* Contatori delle pagine interne: numeri grandi, allineati a sinistra */
+.lt3-svc .elementor-counter, .lt3-svc-dark .elementor-counter { text-align: left; }
+.lt3-svc .elementor-counter-number-wrapper, .lt3-svc-dark .elementor-counter-number-wrapper { justify-content: flex-start; font: 300 64px/1.05 Outfit, sans-serif; letter-spacing: -.02em; }
+.lt3-svc .elementor-counter-title, .lt3-svc-dark .elementor-counter-title { text-align: left; font: 400 15px/1.4 Outfit, sans-serif; }
+.lt3-svc-dark .elementor-counter-number-wrapper { color: #FFFFFF; }
+.lt3-svc-dark .elementor-counter-title { color: #A9C7B0; }
+#sec-metodo .elementor-counter-number-wrapper { justify-content: flex-start; }
+.lt3-faq .elementor-accordion-icon { display: inline-flex; align-items: center; }
+.lt3-faq .elementor-accordion-icon i, .lt3-faq .elementor-accordion-icon svg { font-size: 18px; width: 18px; height: 18px; }
+.lt3-faq .elementor-accordion-icon .elementor-accordion-icon-closed, .lt3-faq .elementor-accordion-icon .elementor-accordion-icon-opened { display: inline-flex; }
+.lt3-svc .elementor-widget-counter, .lt3-svc-dark .elementor-widget-counter, #sec-metodo .elementor-widget-counter { text-align: left !important; }
+.lt3-svc .elementor-counter, .lt3-svc-dark .elementor-counter, #sec-metodo .elementor-counter { align-items: flex-start !important; text-align: left !important; }
+.lt3-svc .elementor-counter-number-wrapper, .lt3-svc-dark .elementor-counter-number-wrapper, #sec-metodo .elementor-counter-number-wrapper, .lt3-svc .elementor-counter-title, .lt3-svc-dark .elementor-counter-title, #sec-metodo .elementor-counter-title { justify-content: flex-start !important; text-align: left !important; width: 100%; }
+.lt3-svc .elementor-counter-number, .lt3-svc-dark .elementor-counter-number, #sec-metodo .elementor-counter-number { text-align: left !important; }
